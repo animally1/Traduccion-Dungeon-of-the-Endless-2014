@@ -55,21 +55,6 @@ Los detalles están en [Qué cambia el parche](#qué-cambia-la-traducción), [Av
 
 La traducción se instala manualmente, tal como se explicaba en el [artículo original del blog (2015)](https://animally-pensando.blogspot.com/2015/04/dungeon-of-endless-en-espanol-descargar.html). **Este repositorio no incluye instalador automático.** La instalación consiste en sustituir el archivo de localización del juego; haz una copia de seguridad del original antes de hacerlo.
 
-1. Cierra el juego.
-2. En Steam, abre **Dungeon of the ENDLESS → Propiedades → Archivos instalados → Explorar**.
-3. Entra en la carpeta `Dungeon of the Endless\Public\Localization\english\`.
-4. Haz una copia de seguridad del archivo original `ED_Localization_Locales.xml`.
-5. Copia el XML traducido a esa carpeta y renómbralo como `ED_Localization_Locales.xml`, sustituyendo el original.
-6. Inicia el juego. La traducción reemplaza los textos de la localización inglesa, por lo que debes mantener el juego configurado en inglés.
-
-Si el juego está instalado en otra ubicación, la ruta será distinta.
-
-## Cómo desinstalarlo
-
-Restaura la copia de seguridad del archivo original `ED_Localization_Locales.xml`.
-
-También puedes usar **Steam → Propiedades → Archivos instalados → Verificar integridad de los archivos del juego** para que Steam reponga los archivos oficiales.
-
 ## Qué cambia la traducción
 
 La traducción sustituye los textos de la localización inglesa por su versión en castellano.
